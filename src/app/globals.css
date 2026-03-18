@@ -1,26 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans:
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+
+  --color-primary: #10b981;
+  --color-primary-foreground: #0a0a0a;
+
+  --color-secondary: #e7e8e5;
+  --color-secondary-foreground: #111111;
+
+  --color-destructive: #d93c15;
+  --color-destructive-foreground: #ffffff;
+
+  --color-muted: #f2f3f0;
+  --color-muted-foreground: #666666;
+
+  --color-accent: #f2f3f0;
+  --color-accent-foreground: #111111;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #111111;
+
+  --color-card: #ffffff;
+  --color-card-foreground: #111111;
+
+  --color-border: #cbccc9;
+  --color-input: #cbccc9;
+  --color-ring: #666666;
+
+  --color-text-primary: #e5e5e5;
+  --color-text-secondary: #6b7280;
+  --color-text-tertiary: #4b5563;
+
+  --color-accent-green: #10b981;
+  --color-accent-amber: #f59e0b;
+  --color-accent-red: #ef4444;
+
+  --color-border-primary: #1f1f1f;
+  --color-bg-page: #0c0c0c;
+  --color-bg-surface: #0f0f0f;
+  --color-bg-input: #111111;
+  --color-bg-elevated: #1a1a1a;
+
+  --radius-lg: 0.75rem;
+  --radius-md: 0.5rem;
+  --radius-sm: 0.25rem;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @theme inline {
+    --color-background: #0a0a0a;
+    --color-foreground: #ededed;
+
+    --color-primary: #10b981;
+    --color-primary-foreground: #0a0a0a;
+
+    --color-secondary: #2e2e2e;
+    --color-secondary-foreground: #ffffff;
+
+    --color-destructive: #ff5c33;
+    --color-destructive-foreground: #ffffff;
+
+    --color-muted: #2e2e2e;
+    --color-muted-foreground: #b8b9b6;
+
+    --color-accent: #2e2e2e;
+    --color-accent-foreground: #ffffff;
+
+    --color-popover: #1a1a1a;
+    --color-popover-foreground: #ffffff;
+
+    --color-card: #1a1a1a;
+    --color-card-foreground: #ffffff;
+
+    --color-border: #2e2e2e;
+    --color-input: #2e2e2e;
+    --color-ring: #666666;
+
+    --color-text-primary: #e5e5e5;
+    --color-text-secondary: #6b7280;
+    --color-text-tertiary: #4b5563;
+
+    --color-accent-green: #10b981;
+    --color-accent-amber: #f59e0b;
+    --color-accent-red: #ef4444;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
 }

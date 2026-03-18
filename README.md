@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevRoast
 
-## Getting Started
+> Paste your code. Get roasted.
 
-First, run the development server:
+DevRoast is a fun code review tool that rates your code — brutally honest or full roast mode. Submit your code and get a "roast score" based on code quality, bad practices, and creative anti-patterns.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Code Submission** - Paste your code and get an instant roast
+- **Roast Mode Toggle** - Choose between honest feedback or maximum sarcasm
+- **Shame Leaderboard** - See the most roasted code on the internet
+- **Syntax Highlighting** - Beautiful code display with shiki
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How It Works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Paste your code in the editor
+2. Toggle "roast mode" for extra sarcasm
+3. Hit the roast button
+4. Get your score and see how you rank!
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+Built with Next.js, Tailwind CSS, and TypeScript.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contributing
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Contributions are welcome! Feel free to open issues and pull requests.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
